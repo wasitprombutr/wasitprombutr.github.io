@@ -2,18 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://wasit.10-xconsulting.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="th" href="https://wasit.10-xconsulting.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasit.10-xconsulting.com/en/"/>
   </url>
   <url>
     <loc>https://wasit.10-xconsulting.com/en/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="th" href="https://wasit.10-xconsulting.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://wasit.10-xconsulting.com/en/"/>
   </url>
   <url>
     <loc>https://wasit.10-xconsulting.com/verify/</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://wasit.10-xconsulting.com/our-brands/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://wasit.10-xconsulting.com/okr-academy-thailand/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://wasit.10-xconsulting.com/urbanpreneur/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>
